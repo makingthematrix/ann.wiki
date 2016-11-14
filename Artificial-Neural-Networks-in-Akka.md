@@ -9,3 +9,9 @@
   * [Further ideas]
 
 If you want to look at only one class in this project  then it's probably [this one](https://github.com/makingthematrix/ann/blob/SOSWithBlock_1.0/src/main/scala/anna/async/Neuron.scala).
+
+   [Abstract]: <https://github.com/makingthematrix/ann/wiki/Abstract>
+   [Full article]: <https://github.com/makingthematrix/ann/blob/SOSWithBlock_1.0/doc/ArtificialNeuralNetworksInAkka.pdf>
+   [Install and use instructions]: <https://github.com/makingthematrix/ann/blob/SOSWithBlock_1.0/doc/InstallAndUseInstructions.pdf>
+   [Further ideas]: <https://github.com/makingthematrix/ann/blob/SOSWithBlock_1.0/doc/FurtherIdeas.pdf>
+README.md (END)
