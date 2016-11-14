@@ -14,4 +14,3 @@ If you want to look at only one class in this project  then it's probably [this 
    [Full article]: <https://github.com/makingthematrix/ann/blob/SOSWithBlock_1.0/doc/ArtificialNeuralNetworksInAkka.pdf>
    [Install and use instructions]: <https://github.com/makingthematrix/ann/blob/SOSWithBlock_1.0/doc/InstallAndUseInstructions.pdf>
    [Further ideas]: <https://github.com/makingthematrix/ann/blob/SOSWithBlock_1.0/doc/FurtherIdeas.pdf>
-README.md (END)
